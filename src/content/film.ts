@@ -218,7 +218,7 @@ export const film: FilmContent = {
       actor: 'Mijalea Carñarte',
       description: 'Descripción breve del personaje.',
       photo: '/media/cast-05.jpg',
-      photoAlt: 'Retrato pendiente de PERSONAJE 05.',
+      photoAlt: 'Retrato de Mijalea Carñarte, intérprete del personaje 05.',
     },
     {
       id: '06',
