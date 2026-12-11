@@ -133,9 +133,8 @@ export const film: FilmContent = {
   metaDescription:
     'Casa abierta y proyección única de The Last Station, un cortometraje de terror y misterio. Consulta fecha, lugar y entrada libre.',
 
-  // REEMPLAZAR: sinopsis definitiva.
   synopsis:
-    'Un grupo de amigos llega a una estación de tren abandonada para grabar un documental. Cuando cae la noche, las grabaciones empiezan a mostrar a una persona menos. Alguien entre ellos está borrando a los demás, uno por uno.',
+    'Seis antiguos compañeros se reencuentran misteriosamente en una estación de buses durante la noche. Lo que parece ser una reunión inesperada pronto se convierte en una experiencia llena de miedo, secretos y recuerdos del pasado. A medida que ocurren extrañas desapariciones, comienzan a descubrir que todo está relacionado con algo que sucedió años atrás: el acoso que sufrió Ricky por parte de sus compañeros. Ahora, alguien ha regresado para hacerles recordar aquello que intentaron olvidar. Una historia de suspenso y misterio que demuestra que nuestras acciones pueden dejar consecuencias que nunca desaparecen.',
 
   // REEMPLAZAR: enlace de YouTube, Vimeo o archivo .mp4. Vacío = video pendiente.
   videoUrl: '',
