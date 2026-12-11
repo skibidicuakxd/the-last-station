@@ -245,7 +245,7 @@ export const film: FilmContent = {
       title: 'Rodaje / Grabación',
       description: 'Tres noches, una linterna.',
       photo: '/media/bts-02.jpg',
-      photoAlt: 'Foto pendiente del rodaje.',
+      photoAlt: 'Equipo durante el rodaje y grabación de escenas.',
     },
     {
       id: '03',
