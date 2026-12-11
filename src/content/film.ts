@@ -194,7 +194,7 @@ export const film: FilmContent = {
       actor: 'James Rivera',
       description: 'Descripción breve del personaje.',
       photo: '/media/cast-02.jpg',
-      photoAlt: 'Retrato pendiente de PERSONAJE 02.',
+      photoAlt: 'Retrato de James Rivera, intérprete del personaje 02.',
     },
     {
       id: '03',
