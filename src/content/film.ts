@@ -157,13 +157,13 @@ export const film: FilmContent = {
   event: {
     // REEMPLAZAR: datos confirmados de la función.
     label: 'Casa abierta · Función única',
-    date: '[FECHA]',
-    time: '[HORA]',
-    venue: '[LUGAR]',
+    date: '11 de diciembre de 2026',
+    time: '9:00 a. m.',
+    venue: 'Unidad Educativa Cotrera Austriaca',
     address: '[DIRECCIÓN]',
     admission: 'Entrada libre',
     mapUrl: '',
-    dateISO: '',
+    dateISO: '2026-12-11T09:00',
     // REEMPLAZAR: imagen /media/funcion.jpg (1200 × 1600). Si falta, se muestra el marco pendiente.
     image: '/media/funcion.jpg',
     imageAlt: 'Imagen pendiente de la función de The Last Station.',
