@@ -264,7 +264,7 @@ export const film: FilmContent = {
     { label: 'YouTube', url: '' },
   ],
 
-  footerNote: 'Cortometraje independiente.',
+  footerNote: 'Cortometraje independiente · Página hecha por Julián Jiménez.',
 
   // REEMPLAZAR: frase de cierre del footer.
   footerClosing: 'Nos vemos en el andén.',
