@@ -163,9 +163,8 @@ export const film: FilmContent = {
     admission: 'Entrada libre',
     mapUrl: 'https://maps.app.goo.gl/DQW69DSXVxgG7Cma6',
     dateISO: '2026-12-11T09:00',
-    // REEMPLAZAR: imagen /media/funcion.jpg (1200 × 1600). Si falta, se muestra el marco pendiente.
     image: '/media/funcion.jpg',
-    imageAlt: 'Imagen pendiente de la función de The Last Station.',
+    imageAlt: 'Escenografía de la Máquina del Tiempo para la casa abierta de The Last Station.',
   },
 
   credits: [
