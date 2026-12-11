@@ -226,7 +226,7 @@ export const film: FilmContent = {
       actor: 'Nikol Magallanes',
       description: 'Descripción breve del personaje.',
       photo: '/media/cast-06.jpg',
-      photoAlt: 'Retrato pendiente de PERSONAJE 06.',
+      photoAlt: 'Retrato de Nikol Magallanes, intérprete del personaje 06.',
     },
   ],
 
