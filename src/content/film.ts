@@ -202,7 +202,7 @@ export const film: FilmContent = {
       actor: 'Ricky Choez',
       description: 'Descripción breve del personaje.',
       photo: '/media/cast-03.jpg',
-      photoAlt: 'Retrato pendiente de PERSONAJE 03.',
+      photoAlt: 'Retrato de Ricky Choez, intérprete del personaje 03.',
     },
     {
       id: '04',
