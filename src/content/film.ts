@@ -169,15 +169,14 @@ export const film: FilmContent = {
     imageAlt: 'Imagen pendiente de la función de The Last Station.',
   },
 
-  // REEMPLAZAR: nombres reales del equipo.
   credits: [
-    { role: 'Dirección', name: '[NOMBRE]' },
-    { role: 'Guion', name: '[NOMBRE]' },
-    { role: 'Producción', name: '[NOMBRE]' },
-    { role: 'Fotografía', name: '[NOMBRE]' },
-    { role: 'Edición', name: '[NOMBRE]' },
-    { role: 'Sonido', name: '[NOMBRE]' },
-    { role: 'Música', name: '[NOMBRE]' },
+    { role: 'Dirección', name: 'Antony Holguín' },
+    { role: 'Guion', name: 'Paulet Ponce, Mijalea Carñarte, Nikol Magallanes' },
+    { role: 'Producción', name: 'Alison Rodríguez, Julian Jimenez' },
+    { role: 'Fotografía', name: 'Luis Álava, Luis Quinde' },
+    { role: 'Edición', name: 'James Rivera, Ricky Choez' },
+    { role: 'Sonido', name: 'Nikol Magallanes' },
+    { role: 'Música', name: 'Samuel Olaya, Dana Pérez' },
   ],
 
   // REEMPLAZAR: personajes, intérpretes y retratos reales.
