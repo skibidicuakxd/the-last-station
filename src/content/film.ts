@@ -210,7 +210,7 @@ export const film: FilmContent = {
       actor: 'Paullet Ponce',
       description: 'Descripción breve del personaje.',
       photo: '/media/cast-04.jpg',
-      photoAlt: 'Retrato pendiente de PERSONAJE 04.',
+      photoAlt: 'Retrato de Paullet Ponce, intérprete del personaje 04.',
     },
     {
       id: '05',
