@@ -92,10 +92,14 @@ const eventTitleRest = eventTitleWords.slice(1).join(' ');
           <dt class="mono">{film.labels.venueLabel}</dt>
           <dd>{event.venue}</dd>
         </div>
-        <div class="event__detail">
-          <dt class="mono">{film.labels.addressLabel}</dt>
-          <dd>{event.address}</dd>
-        </div>
+        {
+          addressReady && (
+            <div class="event__detail">
+              <dt class="mono">{film.labels.addressLabel}</dt>
+              <dd>{event.address}</dd>
+            </div>
+          )
+        }
         <div class="event__detail event__detail--map">
           <dt class="mono">{film.labels.mapLabel}</dt>
           <dd>

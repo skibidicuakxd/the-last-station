@@ -3,6 +3,10 @@ import { film } from '../content/film';
 
 const closing = film.footerClosing.replace(/[.]+$/, '');
 const links = film.social.filter((item) => item.url.trim().length > 0);
+const addressReady =
+  film.event.address.trim().length > 0 &&
+  !film.event.address.includes('[') &&
+  !film.event.address.includes(']');
 const initials = film.title
   .split(/\s+/)
   .map((word) => word.charAt(0))
@@ -75,8 +79,7 @@ const initials = film.title
           {film.event.date} · {film.event.time}
           <br />
           {film.event.venue}
-          <br />
-          {film.event.address}
+          {addressReady && <><br />{film.event.address}</>}
         </p>
         <p class="footer__admission mono">
           <span class="footer__admission-mark" aria-hidden="true"></span>
