@@ -148,10 +148,10 @@ export const film: FilmContent = {
   heroAlt: 'Fotografía pendiente de la estación abandonada.',
 
   // REEMPLAZAR: datos técnicos reales.
-  duration: '[DURACIÓN]',
+  duration: '6:20',
   year: '2026',
   genre: 'Terror / Misterio',
-  format: '[FORMATO]',
+  format: 'MP4',
 
   event: {
     // REEMPLAZAR: datos confirmados de la función.
