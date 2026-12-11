@@ -237,7 +237,7 @@ export const film: FilmContent = {
       title: 'Guion / Storyboard',
       description: 'Equipo de rodaje — Los que participan directamente en las grabaciones.',
       photo: '/media/bts-01.jpg',
-      photoAlt: 'Foto pendiente del proceso de guion y storyboard.',
+      photoAlt: 'Equipo de rodaje en Guion / Storyboard.',
     },
     {
       id: '02',
