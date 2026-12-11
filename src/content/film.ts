@@ -253,7 +253,7 @@ export const film: FilmContent = {
       title: 'Edición / Detrás de cámaras',
       description: 'El montaje del silencio.',
       photo: '/media/bts-03.jpg',
-      photoAlt: 'Foto pendiente del proceso de edición.',
+      photoAlt: 'Detrás de cámaras durante la grabación.',
     },
   ],
 
