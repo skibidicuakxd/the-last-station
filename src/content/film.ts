@@ -185,15 +185,15 @@ export const film: FilmContent = {
     {
       id: '01',
       character: 'PERSONAJE 01',
-      actor: 'pato',
+      actor: 'Julian Jimenez',
       description: 'es un pato',
       photo: '/media/cast-01.jpg',
-      photoAlt: 'Retrato de pato, intérprete del personaje 01.',
+      photoAlt: 'Retrato de Julian Jimenez, intérprete del personaje 01.',
     },
     {
       id: '02',
       character: 'PERSONAJE 02',
-      actor: 'INTÉRPRETE 02',
+      actor: 'James Rivera',
       description: 'Descripción breve del personaje.',
       photo: '/media/cast-02.jpg',
       photoAlt: 'Retrato pendiente de PERSONAJE 02.',
@@ -201,7 +201,7 @@ export const film: FilmContent = {
     {
       id: '03',
       character: 'PERSONAJE 03',
-      actor: 'INTÉRPRETE 03',
+      actor: 'Ricky Choez',
       description: 'Descripción breve del personaje.',
       photo: '/media/cast-03.jpg',
       photoAlt: 'Retrato pendiente de PERSONAJE 03.',
@@ -209,7 +209,7 @@ export const film: FilmContent = {
     {
       id: '04',
       character: 'PERSONAJE 04',
-      actor: 'INTÉRPRETE 04',
+      actor: 'Paullet Ponce',
       description: 'Descripción breve del personaje.',
       photo: '/media/cast-04.jpg',
       photoAlt: 'Retrato pendiente de PERSONAJE 04.',
@@ -217,7 +217,7 @@ export const film: FilmContent = {
     {
       id: '05',
       character: 'PERSONAJE 05',
-      actor: 'INTÉRPRETE 05',
+      actor: 'Mijalea Carñarte',
       description: 'Descripción breve del personaje.',
       photo: '/media/cast-05.jpg',
       photoAlt: 'Retrato pendiente de PERSONAJE 05.',
@@ -225,7 +225,7 @@ export const film: FilmContent = {
     {
       id: '06',
       character: 'PERSONAJE 06',
-      actor: 'INTÉRPRETE 06',
+      actor: 'Nikol Magallanes',
       description: 'Descripción breve del personaje.',
       photo: '/media/cast-06.jpg',
       photoAlt: 'Retrato pendiente de PERSONAJE 06.',
