@@ -237,7 +237,7 @@ export const film: FilmContent = {
       id: '01',
       number: '01',
       title: 'Guion / Storyboard',
-      description: 'Del papel a la estación.',
+      description: 'Equipo de rodaje — Los que participan directamente en las grabaciones.',
       photo: '/media/bts-01.jpg',
       photoAlt: 'Foto pendiente del proceso de guion y storyboard.',
     },
