@@ -139,14 +139,14 @@ event: {
 
 ### Redes sociales
 
+El pie ya no muestra la columna de redes. Los datos de `social` se conservan en `film.ts` por si se quieren reactivar más adelante; mientras tanto no aparecen en la página.
+
 ```ts
 social: [
   { label: 'Instagram', url: '' },
   { label: 'YouTube', url: '' },
 ],
 ```
-
-Pega la URL completa. Si dejas `url: ''`, la red no se enlaza y se muestra como pendiente. Puedes añadir más redes con el mismo formato.
 
 ### Video
 
@@ -246,7 +246,6 @@ Comprueba:
 - [ ] `dateISO` está completo (si ya hay fecha confirmada).
 - [ ] El botón de mapa lleva a la ubicación correcta.
 - [ ] El video abre y se cierra correctamente.
-- [ ] Las redes sociales apuntan a las cuentas oficiales.
 - [ ] Los agradecimientos están completos.
 - [ ] No queda ningún `[` en `src/content/film.ts`.
 

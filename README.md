@@ -182,7 +182,6 @@ Si usas un dominio propio, define `SITE_URL=https://tudominio.com` en Vercel →
 - [ ] `dateISO` completo para activar el JSON-LD.
 - [ ] Imágenes en `public/media` con los nombres esperados.
 - [ ] `videoUrl` válido o vacío de forma intencional.
-- [ ] Enlaces sociales revisados.
 - [ ] `SITE_URL` con el dominio final.
 - [ ] Revisión en móvil (320–430 px) y escritorio.
 - [ ] Probar teclado, menú móvil y modal de video.

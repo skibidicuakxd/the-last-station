@@ -272,7 +272,8 @@ export const film: FilmContent = {
   footerClosing: 'Nos vemos en el andén.',
 
   // REEMPLAZAR: agradecimientos reales.
-  acknowledgements: '[AGRADECIMIENTOS]',
+  acknowledgements:
+    'Un profundo agradecimiento a todo el elenco y personajes, y al profesor que nos guió en todo este proyecto.',
 
   copyrightYear: '2026',
 

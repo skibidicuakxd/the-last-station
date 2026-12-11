@@ -2,7 +2,6 @@
 import { film } from '../content/film';
 
 const closing = film.footerClosing.replace(/[.]+$/, '');
-const links = film.social.filter((item) => item.url.trim().length > 0);
 const addressReady =
   film.event.address.trim().length > 0 &&
   !film.event.address.includes('[') &&
@@ -46,30 +45,7 @@ const initials = film.title
       </div>
 
       <div class="footer__col">
-        <h2 class="footer__title mono">{film.labels.footerSocial}</h2>
-        {
-          links.length > 0 ? (
-            <ul class="footer__social">
-              {links.map((item) => (
-                <li>
-                  <a
-                    class="link"
-                    href={item.url}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >
-                    {item.label}
-                    <span aria-hidden="true"> ↗</span>
-                  </a>
-                </li>
-              ))}
-            </ul>
-          ) : (
-            <p class="footer__muted mono">{film.labels.socialPending}</p>
-          )
-        }
-
-        <h2 class="footer__title footer__title--spaced mono">{film.labels.thanks}</h2>
+        <h2 class="footer__title mono">{film.labels.thanks}</h2>
         <p class="footer__thanks">{film.acknowledgements}</p>
       </div>
 
@@ -181,10 +157,6 @@ const initials = film.title
     letter-spacing: 0.16em;
   }
 
-  .footer__title--spaced {
-    margin-top: 1.85rem;
-  }
-
   .footer__credits {
     display: grid;
     gap: 0;
@@ -213,27 +185,6 @@ const initials = film.title
   .footer__name {
     color: var(--bone);
     text-align: right;
-  }
-
-  .footer__social {
-    display: grid;
-    gap: 0.35rem;
-    color: var(--bone);
-    font-family: var(--font-mono);
-    font-size: 0.68rem;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-  }
-
-  .footer__social a {
-    display: inline-flex;
-    align-items: center;
-    min-height: 2.75rem;
-  }
-
-  .footer__muted {
-    color: var(--smoke);
-    font-size: 0.6rem;
   }
 
   .footer__thanks {
